@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# SQLite database
+backend/deploypilot.db
+backend/*.db
+
+# Node dependencies
+frontend/node_modules/
+
+# Frontend production build
+frontend/dist/
+
+# Environment files (future use)
+.env
+.env.*
