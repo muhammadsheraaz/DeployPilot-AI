@@ -21,4 +21,5 @@ class DeploymentRequest(BaseModel):
         min_length=5,
         max_length=1000
     )
-
+class DeploymentStatusUpdate(BaseModel):
+    status: str
